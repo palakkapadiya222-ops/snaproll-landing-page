@@ -3,6 +3,7 @@
         <title> SNAP ROLL | AI Powered Attendance System</title>
         <link rel="stylesheet" href ="{{url_for('static', filename='css/style.css')}}">
         <link rel="icon" type="image/png" href ="{{url_for('static', filename='img/logo_ai_attendance.png')}}">
+        
 
     </head>
     <body>
@@ -98,7 +99,7 @@
                     <div class = "step-badge">Step 01</div>
                     <h3>Secure Login</h3>
                     <p>
-                        Start your sessionwith our high-security authentication portal.your data is encrypted and synced across all your devices.
+                        Start your session with our high-security authentication portal.your data is encrypted and synced across all your devices.
                     </p>
                 </div> 
                 <div class = "flow-image">
@@ -219,6 +220,54 @@
                 </div>
                 
             </div>
+        </div>
+    </section>
+
+     <section id="student-journey" class="teacher-flow">
+        <div class="flow-container">
+            <div class="section-tag" style="text-align: center; margin-bottom:40px; display: block">--Workflow--</div>
+            <h2 style=" text-align: center; font-size:3.5rem; margin-bottom:80px">The Student's Journey</h2>
+
+            <div class="flow-step">
+                <div class="flow-content">
+                    <div class = "step-badge">Phase 01</div>
+                    <h3>Instant Enrollment</h3>
+                    <p>
+                        Student joins courses in seconds using unique QR codes or course links provided by their teachers.NO tedious sign-up forms.
+                    </p>
+                    
+                </div> 
+                <div class = "flow-image">
+                    <img src="{{url_for('static', filename='img/demo/student_login_using_face_recognition.png')}}",alt="flow image">
+                </div>
+            </div>
+
+            <div class="flow-step">
+                <div class="flow-content">
+                    <div class = "step-badge">Phase 02</div>
+                    <h3>Biometric Registration</h3>
+                    <p>
+                        Students register their FaceID and VoiceID once. Our AI securely stores these biometrics for all future class sessions.
+                    </p>
+                </div> 
+                <div class = "flow-image">
+                    <img src="{{url_for('static', filename='img/demo/.png')}}",alt="flow image">
+                </div>
+            </div>
+
+            <div class="flow-step">
+                <div class="flow-content">
+                    <div class = "step-badge">Phase 03</div>
+                    <h3>Personal Dashboard</h3>
+                    <p>
+                        A unified view for students to track their attendance percentage across all subjects and receive real-time updates.
+                    </p>
+                </div> 
+                <div class = "flow-image">
+                    <img src="{{url_for('static', filename='img/demo/student_enrolled_subjects.png')}}",alt="flow image">
+                </div>
+            </div>
+
         </div>
     </section>
 
